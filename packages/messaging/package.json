@@ -14,10 +14,10 @@
     "pg": "^8.13.1"
   },
   "peerDependencies": {
-    "@nestjs/common": "^12.5.0"
+    "@nestjs/common": "^12.6.3"
   },
   "devDependencies": {
-    "@nestjs/common": "^12.5.0",
+    "@nestjs/common": "^12.6.3",
     "@types/jest": "^30.0.0",
     "@types/pg": "^8.11.10",
     "jest": "^30.5.2",
